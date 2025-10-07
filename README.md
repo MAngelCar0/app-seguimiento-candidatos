@@ -1,16 +1,120 @@
-# React + Vite
+#  Sistema de Seguimiento de Candidatos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##  Introducción
 
-Currently, two official plugins are available:
+El **Sistema de Seguimiento de Candidatos** es una aplicación web diseñada para gestionar y visualizar la información de los postulantes de una empresa de forma eficiente y organizada.  
+Su objetivo principal es facilitar al equipo de reclutamiento el control del estado de los candidatos durante las diferentes etapas del proceso de selección.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### ¿Qué es?
 
-## React Compiler
+Es una aplicación **frontend** desarrollada con **React.js** (utilizando **Vite** como entorno de desarrollo rápido) que simula la gestión de candidatos mediante una **API falsa** basada en **JSON Server**.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### ¿Para qué se usa?
 
-## Expanding the ESLint configuration
+Se utiliza para:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Registrar y visualizar candidatos.  
+- Filtrar y buscar información relevante.  
+- Simular operaciones CRUD (crear, leer, actualizar y eliminar) sobre una API falsa.  
+- Ofrecer una interfaz moderna e intuitiva para los reclutadores.  
+
+---
+
+##  Stack de Desarrollo
+
+| Tecnología | Descripción | Versión |
+|-------------|-------------|----------|
+| ⚛️ **React** | Biblioteca principal para la interfaz de usuario | 18.x |
+| ⚡ **Vite** | Entorno de desarrollo rápido para React | 5.x |
+| 💻 **JavaScript (ES6+)** | Lenguaje de programación utilizado | — |
+| 🧱 **HTML5 / CSS3** | Estructura y estilos base del proyecto | — |
+| 📦 **JSON Server** | Simulación de API REST para pruebas | — |
+| 🔧 **Node.js / npm** | Gestión de dependencias y ejecución local | 20.x / 10.x |
+
+---
+
+## 📂 Estructura del Proyecto
+
+La estructura de carpetas propuesta es la siguiente:
+
+├── src/
+│ ├── api/
+│ │ └── candidateService.js
+│ ├── components/
+│ │ ├── CandidateCard.jsx
+│ │ └── Header.jsx
+│ ├── helps/
+│ │ └── formatDate.js
+│ ├── pages/
+│ │ ├── Home.jsx
+│ │ └── CandidateDetail.jsx
+│ ├── routes/
+│ │ └── AppRoutes.jsx
+│ ├── App.jsx
+│ └── main.jsx
+├── db.json
+├── package.json
+└── vite.config.js
+
+
+### Descripción de carpetas
+
+- **`api/`** → Contiene los servicios que interactúan con la API falsa (JSON Server).  
+- **`components/`** → Contiene componentes reutilizables (botones, tarjetas, headers, etc.).  
+- **`helps/`** → Incluye funciones auxiliares y utilitarias de uso común.  
+- **`pages/`** → Contiene las páginas principales del sistema (pantallas completas).  
+- **`routes/`** → Define y organiza las rutas de navegación del proyecto.  
+- **`db.json`** → Archivo que simula la base de datos de candidatos.  
+
+---
+
+## ⚙️ Instalación
+
+Sigue los pasos a continuación para ejecutar el proyecto localmente:
+
+1. **Clonar el repositorio**
+   ```bash
+   git clone https://github.com/tu-usuario/seguimiento-candidatos.git
+
+cd seguimiento-candidatos
+npm install
+npm install -g json-server
+
+Crear un archivo db.json en la raíz con datos simulados.
+
+Ejecutar JSON Server:
+
+npx json-server --watch db.json --port 3001
+
+Iniciar el servidor de desarrollo:
+
+npm run dev
+
+## Colaboración (Pull Request)
+
+Si deseas colaborar en el proyecto, sigue estos pasos:
+
+Contacta al autor por correo electrónico para coordinar la colaboración.
+
+Haz un fork del repositorio y crea una nueva rama para tus cambios:
+
+git checkout -b feature/nueva-funcionalidad
+
+Realiza tus modificaciones y haz commit:
+
+git commit -m "Agrega nueva funcionalidad"
+
+Sube tus cambios y crea un Pull Request desde GitHub.
+
+En el Pull Request, describe claramente los cambios realizados y su propósito.
+
+Participa en la discusión y ajustes necesarios hasta que se apruebe tu contribución.
+
+## Contacto
+
+Email: trucutrucu@gmail.com
+
+LinkedIn: linkedin.com/in/tintantun
+
+Twitter: @tintantun
+
